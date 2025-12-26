@@ -1,29 +1,56 @@
-.header_outer_container{
+.header_outer_container {
     position: sticky;
     top: 0;
     display: flex;
     justify-content: center;
     align-items: center;
-    /*background-color: rgb(148, 132, 132); */
-    background-color: rgb(red, green, blue);
-    background-color: transparent;
+    background-color: black;
     height: 10vh;
     color: white;
     transition: all 0.5s;
     transition-timing-function: ease-in;
-    z-index: 1;
-    /*background-color: red; */
-
-
+    z-index: 10; /* Keeps header above other content */
 }
-.nav_black{
-    background-color: rgb(red, green, blue);
 
-}
-.header_container{
-    width: 90%;
+/* This is the wrapper that separates Left and Right */
+.header_container {
+    width: 95%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /* backgroun-color: yellow*/
+}
+
+/* Styling both Left and Right lists */
+.header_left ul, .header_right ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar link text styling */
+.header_left ul li {
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Right side icons styling */
+.header_right ul li {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+/* Small hover effect for links */
+.header_left ul li:hover {
+    color: #e5e5e5;
+}
+
+/* Ensure the logo looks clean */
+.header_left img {
+    object-fit: contain;
+    display: block;
 }

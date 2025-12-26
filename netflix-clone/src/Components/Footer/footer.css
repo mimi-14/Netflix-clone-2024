@@ -1,0 +1,66 @@
+.footer-outer-container {
+    background-color: #111; /* Standard Netflix dark background */
+    color: gray;
+    display: flex;
+    justify-content: center;
+    padding: 50px 0; /* Adds space at top and bottom */
+}
+
+.footer-inner-container {
+   width: 100%;
+   max-width: 1000px; /* Keeps it from getting too wide on big screens */
+}
+
+.footer-icons {
+    width: 120px; /* Use px instead of % for better control */
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.footer-data {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; /* Allows columns to wrap on smaller screens */
+}
+
+.footer-data ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-data ul li {
+    cursor: pointer;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.footer-data ul li:hover {
+    text-decoration: underline;
+}
+
+.service-code {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: gray 1px solid;
+    width: fit-content; /* Automatically fits the text "Service Code" */
+    padding: 5px 10px;
+    margin: 20px 0;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.service-code:hover {
+    color: #fff;
+    border: #fff 1px solid;
+}
+
+.copy-write {
+    font-size: 12px;
+    margin-top: 10px;
+    color: gray;
+}
